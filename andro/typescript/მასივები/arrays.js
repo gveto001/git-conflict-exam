@@ -1,0 +1,11 @@
+var fruits = ["ვაშლი", "ბანანი", "ფორთოხალი"];
+var grades = [10, 9, 8, 10, 7];
+var atendance = [true, true, false, true];
+console.log("ჩემი ხილი", fruits);
+console.log("ქულები", grades);
+var firstfruit = fruits[0];
+console.log("პირვრლი ხილი არის:", firstfruit);
+var thirdgrade = grades[2];
+console.log("მესამე ქულა არის:", thirdgrade);
+var fruitcount = fruits.length;
+console.log("სულ ხილის რაოდენობა:", fruitcount);
