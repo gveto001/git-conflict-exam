@@ -1,8 +1,0 @@
-json{
-    "compilerOptions":{
-      "target":"ES2016",
-      "rootDir":"./src",
-      "outDir":"./Dist",
-      "strict":true
-    }
-}
